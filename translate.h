@@ -12,4 +12,6 @@ typedef struct Morse {
 bool morse_to_ascii(char *input, Tree *root);
 bool ascii_to_morse(char *input, Tree *root);
 
+bool translate(char *input, char *dir, Tree *root);
+
 #endif

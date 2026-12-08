@@ -24,7 +24,7 @@ void free_tree(Tree *branch) {
 static Tree *create_node(char character) {
     Tree *n = (Tree*) malloc(sizeof(Tree));
     if (n == NULL) {
-        printf("Nem sikerült memóriát foglalni!\n");
+        printf("Nem sikerult memoriat foglalni!\n");
         return NULL;
     }
     n->character = character;

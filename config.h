@@ -14,4 +14,10 @@ char *guess_direction(char *input);
 
 bool check(int linec, char *character, char *combination);
 
+bool argcheck(int argc, char **argv);
+
+void dirhandle(char **dir, char *input);
+
+void remove_redundant_whitespaces(char *input);
+
 #endif
